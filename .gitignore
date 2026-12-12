@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python / Django
+__pycache__/
+*.pyc
+.venv/
+venv/
+db.sqlite3
+*.sqlite3
+
+# Fichiers générés et données
+media/
+backups/
+exports/
+*.dump
+
+# Éditeurs / système
+.vscode/
+.idea/
+.DS_Store
